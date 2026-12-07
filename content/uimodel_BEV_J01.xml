@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="BEV_J01" info="Bevallás a dohánygyártmányok után fizetendő, illetve visszaigényelhető jövedéki adó és általános forgalmi adó összegéről, valamint az önellenőrzéssel történő helyesbítésről" mainDocumentId="BEV_J01" major="20" minor="10" mukodesiMod="KIVONATOLT" name="BEV_J01" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a dohánygyártmányok után fizetendő, illetve visszaigényelhető jövedéki adó és általános forgalmi adó összegéről, valamint az önellenőrzéssel történő helyesbítésről" webName="BEV_J01" webOnell="false">
+<WebUIModel csempeMod="MENU" id="BEV_J01" info="Bevallás a dohánygyártmányok után fizetendő, illetve visszaigényelhető jövedéki adó és általános forgalmi adó összegéről, valamint az önellenőrzéssel történő helyesbítésről" mainDocumentId="BEV_J01" major="20" minor="12" mukodesiMod="KIVONATOLT" name="BEV_J01" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a dohánygyártmányok után fizetendő, illetve visszaigényelhető jövedéki adó és általános forgalmi adó összegéről, valamint az önellenőrzéssel történő helyesbítésről" webName="BEV_J01" webOnell="false">
     <Form id="BEV_J01" name="BEV_J01" webDefaultLength="4" webInfo="Bevallás a dohánygyártmányok után fizetendő, illetve visszaigényelhető jövedéki adó és általános forgalmi adó összegéről, valamint az önellenőrzéssel történő helyesbítésről" webName="BEV_J01">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -7810,77 +7810,83 @@
                 <TileMenuItem id="120195"/>
             </TileMenus>
         </Menu>
-        <Message id="1" msgLevel="error">
+        <Message id="1" msgLevel="warning">
+            <CalcId>18718</CalcId>
+            <CalcId>549</CalcId>
+            <Msg>[Adózói nyilatkozatok/Jövedéki adóval, illetőleg a kiutalással kapcsolatos nyilatkozatok/Jövedéki adóval kapcsolatos nyilatkozatok] Amennyiben az Adókötelezettségem nem keletkezet mező jelölésre kerül, akkor a Tárgyidőszakban megállapított adó mezőcsoport nem tölthető ki. (Hibakód=&lt;R038&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="warning">
+            <CalcId>18719</CalcId>
+            <CalcId>550</CalcId>
+            <Msg>[Adózói nyilatkozatok/Jövedéki adóval, illetőleg a kiutalással kapcsolatos nyilatkozatok/Jövedéki adóval kapcsolatos nyilatkozatok] Amennyiben az Adókötelezettségem nem keletkezet mező jelölésre kerül, akkor a Tárgyidőszakban visszaigényelt (levont) adó mezőcsoport nem tölthető ki. (Hibakód=&lt;R039&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="warning">
+            <CalcId>18722</CalcId>
+            <CalcId>18720</CalcId>
+            <CalcId>18723</CalcId>
+            <CalcId>551</CalcId>
+            <Msg>[Adózói nyilatkozatok/Jövedéki adóval, illetőleg a kiutalással kapcsolatos nyilatkozatok/Jövedéki adóval kapcsolatos nyilatkozatok] Amennyiben az Adókötelezettségem nem keletkezet mező jelölésre kerül, akkor a Fizetendő vagy visszaigényelhető adó mezőcsoport és az Átvezetés és/vagy részleges kiutalási kérelem mezőcsoport nem tölthető ki. (Hibakód=&lt;R040&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="warning">
+            <CalcId>18721</CalcId>
+            <CalcId>554</CalcId>
+            <Msg>[Adózói nyilatkozatok/Jövedéki adóval, illetőleg a kiutalással kapcsolatos nyilatkozatok/Jövedéki adóval kapcsolatos nyilatkozatok]Amennyiben az Adókötelezettségem nem keletkezet mező jelölésre kerül, akkor az Adóbevallást igazoló okmány adatok mezőcsoport nem tölthető ki.  (Hibakód=&lt;R041&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="error">
             <CalcId>242</CalcId>
             <Msg>[Fizetendő vagy visszaigényelhető adó] [Átvezetés és/vagy részleges kiutalási kérelem] Összesen: Részlegesen kiutalásra kért összeg mezőben feltüntetett összegnek kisebbnek kell lennie a Visszaigényelhető adó mezőkben feltüntetett összegnél. (Hibakód=&lt;R079&gt;)</Msg>
         </Message>
-        <Message id="2" msgLevel="error">
+        <Message id="6" msgLevel="error">
             <CalcId>538</CalcId>
             <Msg>[Fizetendő vagy visszaigényelhető adó] [Átvezetés és/vagy részleges kiutalási kérelem] A Terhelendő adó összege mezőt, vagy a Jóváírandó adó összege mezőt, vagy Részleges kiutalásra kért összeg mezőt nem jól töltötte ki. Az Összesen Részleges kiutalásra kért összeg mezőben feltüntetett összegnek és az Összesen: Jóváírandó adó mezőben feltüntetett összegnek egyenlőnek kell lennie az Összesen Terhelendő  adó mezőben feltüntetett összeggel.  (Hibakód=&lt;R080&gt;)</Msg>
         </Message>
-        <Message id="3" msgLevel="error">
+        <Message id="7" msgLevel="error">
             <CalcId>234</CalcId>
             <CalcId>334</CalcId>
             <Msg>[Adózói nyilatkozatok/Jövedéki adóval, illetőleg a kiutalással kapcsolatos nyilatkozatok/Kiutalással kapcsolatos nyilatkozatok] [Adózói nyilatkozatok/Jövedéki adóval, illetőleg a kiutalással kapcsolatos nyilatkozatok/Jövedéki adóval kapcsolatos nyilatkozatok] Ha jelölte a Teljes összeg kiutalása kérésének jelölése mezőt, vagy az Átvezetési és/vagy részleges kiutalási kérelem mezőt, vagy a Kiutalást nem kér jelelése mezőt, akkor a Visszaigényelhető jövedéki adó jelölése mezőt ki kell töltenie (fordítva is igaz). (Hibakód=&lt;R010&gt;)</Msg>
         </Message>
-        <Message id="4" msgLevel="error">
+        <Message id="8" msgLevel="error">
             <CalcId>235</CalcId>
             <CalcId>540</CalcId>
             <Msg>[Adózói nyilatkozatok/Jövedéki adóval, illetőleg a kiutalással kapcsolatos nyilatkozatok/Jövedéki adóval kapcsolatos nyilatkozatok][Fizetendő vagy visszaigényelhető adó] Hibásan rendelkezett a visszaigényelhető adóról vagy nem jelölte be a Visszaigényelhető jövedéki adó jelölése mezőt.  (Hibakód=&lt;R050&gt;)</Msg>
         </Message>
-        <Message id="5" msgLevel="error">
+        <Message id="9" msgLevel="error">
             <CalcId>241</CalcId>
             <Msg>[Adózói nyilatkozatok/Jövedéki adóval, illetőleg a kiutalással kapcsolatos nyilatkozatok/Kiutalással kapcsolatos nyilatkozatok] [Átvezetés és/vagy részleges kiutalási kérelem] Amennyiben az Átvezetés és/vagy részleges kiutalási kérelem mező jelölésre kerül, akkor az Összesen Terhelendő adó mező és az Összesen Jóváírandó adó mező vagy az Összesen Részlegesen kiutalásra kért összeg mező kitöltött.  (Hibakód=&lt;R053&gt;)</Msg>
         </Message>
-        <Message id="6" msgLevel="error">
+        <Message id="10" msgLevel="error">
             <CalcId>537</CalcId>
             <Msg>[Adózói nyilatkozatok/Jövedéki adóval, illetőleg a kiutalással kapcsolatos nyilatkozatok/Kiutalással kapcsolatos nyilatkozatok] A Teljes összeg kiutalása kérésének jelölése mező, vagy az Átvezetési és/vagy részleges kiutalási kérelem mező, vagy a Kiutalást nem kér jelelése mező, közül egyszerre csak egy lehet kitöltve. (Hibakód=&lt;R011&gt;)</Msg>
         </Message>
-        <Message id="7" msgLevel="error">
+        <Message id="11" msgLevel="error">
             <CalcId>561</CalcId>
             <Msg>[Adózói nyilatkozatok/Jövedéki adóval, illetőleg a kiutalással kapcsolatos nyilatkozatok/Jövedéki adóval kapcsolatos nyilatkozatok] [Azonosító adatok/Bevallás azonosítása] Amennyiben az Adókötelezettségem nem keletkezett mezőt kitöltötte, akkor a Bevallás jellege mező csak üres lehet. (Hibakód=&lt;R014&gt;)</Msg>
         </Message>
-        <Message id="8" msgLevel="error">
+        <Message id="12" msgLevel="error">
             <CalcId>236</CalcId>
             <Msg>[Azonosító adatok/Bevallás azonosítása] [Önellenőrzés/Önellenőrzéssel feltárt, megfizetet adó] Amennyiben az Önellenőrzéssel feltárt megfizetet adó mezőcsoportban a Jövedéki adó (ezer Ft) mezőben, vagy az Általános forgalmi adó (ezer Ft) mezőben összeg szerepel, akkor a Bevallás jellege mezőben az önellenőrzést vagy ismételt önellenőrzést jelölni kell. (Hibakód=&lt;R051&gt;)</Msg>
         </Message>
-        <Message id="9" msgLevel="error">
+        <Message id="13" msgLevel="error">
             <CalcId>237</CalcId>
             <Msg>[Azonosító adatok/Bevallás azonosítása] [Önellenőrzés/Önellenőrzéssel feltárt, megfizetet adó] Amennyiben az Önellenőrzéssel feltárt megfizetet adó mezőcsoportban az Önellenőrzési pótlék  mezőben összeg szerepel, akkor a Bevallás jellege mezőben az önellenőrzést vagy ismételt önellenőrzést jelölni kell. (Hibakód=&lt;R052&gt;)</Msg>
         </Message>
-        <Message id="10" msgLevel="error">
+        <Message id="14" msgLevel="error">
             <CalcId>18704</CalcId>
             <Msg>[Adózói nyilatkozatok/Jövedéki adóval, illetőleg a kiutalással kapcsolatos nyilatkozatok/Jövedéki adóval kapcsolatos nyilatkozatok] Amennyiben az Adókötelezettségem nem keletkezett mező kitöltésére nem kerül sor, akkor a Tárgyidőszakban megállapított adó mezőcsoport, vagy a Tárgyidőszakban visszaigényelt (levont) adó mezőcsoport kitöltése kötelező! (Hibakód=&lt;R139&gt;)</Msg>
         </Message>
-        <Message id="11" msgLevel="error">
+        <Message id="15" msgLevel="error">
             <CalcId>18707</CalcId>
             <Msg>[Azonosító adatok/Kötelező adatok] A címben a közterület neve, épület, lépcsőház, emelet valamint az ajtó adata helyrajzi szám esetén nem adható meg! (Hibakód=&lt;R018&gt;)</Msg>
         </Message>
-        <Message id="12" msgLevel="error">
+        <Message id="16" msgLevel="error">
             <CalcId>18708</CalcId>
             <Msg>[Azonosító adatok/Kötelező adatok] A címben a közterület neve, épület, lépcsőház, emelet valamint az ajtó adata postafiók esetén nem adható meg! (Hibakód=&lt;R019&gt;)</Msg>
         </Message>
-        <Message id="13" msgLevel="error">
+        <Message id="17" msgLevel="error">
             <CalcId>100001</CalcId>
             <CalcId>100002</CalcId>
             <CalcId>100003</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
-        </Message>
-        <Message id="14" msgLevel="warning">
-            <CalcId>549</CalcId>
-            <Msg>[Adózói nyilatkozatok/Jövedéki adóval, illetőleg a kiutalással kapcsolatos nyilatkozatok/Jövedéki adóval kapcsolatos nyilatkozatok] Amennyiben az Adókötelezettségem nem keletkezet mező jelölésre kerül, akkor a Tárgyidőszakban megállapított adó mezőcsoport nem tölthető ki. (Hibakód=&lt;R038&gt;)</Msg>
-        </Message>
-        <Message id="15" msgLevel="warning">
-            <CalcId>550</CalcId>
-            <Msg>[Adózói nyilatkozatok/Jövedéki adóval, illetőleg a kiutalással kapcsolatos nyilatkozatok/Jövedéki adóval kapcsolatos nyilatkozatok] Amennyiben az Adókötelezettségem nem keletkezet mező jelölésre kerül, akkor a Tárgyidőszakban visszaigényelt (levont) adó mezőcsoport nem tölthető ki. (Hibakód=&lt;R039&gt;)</Msg>
-        </Message>
-        <Message id="16" msgLevel="warning">
-            <CalcId>551</CalcId>
-            <Msg>[Adózói nyilatkozatok/Jövedéki adóval, illetőleg a kiutalással kapcsolatos nyilatkozatok/Jövedéki adóval kapcsolatos nyilatkozatok] Amennyiben az Adókötelezettségem nem keletkezet mező jelölésre kerül, akkor a Fizetendő vagy visszaigényelhető adó mezőcsoport és az Átvezetés és/vagy részleges kiutalási kérelem mezőcsoport nem tölthető ki. (Hibakód=&lt;R040&gt;)</Msg>
-        </Message>
-        <Message id="17" msgLevel="warning">
-            <CalcId>554</CalcId>
-            <Msg>[Adózói nyilatkozatok/Jövedéki adóval, illetőleg a kiutalással kapcsolatos nyilatkozatok/Jövedéki adóval kapcsolatos nyilatkozatok]Amennyiben az Adókötelezettségem nem keletkezet mező jelölésre kerül, akkor az Adóbevallást igazoló okmány adatok mezőcsoport nem tölthető ki.  (Hibakód=&lt;R041&gt;)</Msg>
         </Message>
         <Message id="18" msgLevel="warning">
             <CalcId>15437</CalcId>

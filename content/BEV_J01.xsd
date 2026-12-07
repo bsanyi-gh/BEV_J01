@@ -4,10 +4,10 @@
         xmlns:enm1="https://soap.api.nav.gov.hu/definitions/model/2.0/altalanos_iranyitoszam"
         xmlns:enm3="https://soap.api.nav.gov.hu/definitions/model/2.0/altalanos_adonemkod"
         xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
-        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/BEV_J01/20.10.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/BEV_J01/20.12.0"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/BEV_J01/20.10.0">
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/BEV_J01/20.12.0">
    <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
            schemaLocation="form_xsd_metaschema.xsd"/>
    <import namespace="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
